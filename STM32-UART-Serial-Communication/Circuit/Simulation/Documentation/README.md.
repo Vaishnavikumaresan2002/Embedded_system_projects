@@ -1,0 +1,37 @@
+Technical Documentation
+
+Project Title
+
+UART-Based Serial Communication System Using STM32.
+
+Objective
+
+To establish serial communication between an STM32 microcontroller and a computer.
+
+Microcontroller
+
+STM32 NUCLEO-F401RE.
+
+Programming Language
+
+Embedded C.
+
+Communication Protocol
+
+UART.
+
+Peripheral
+
+USART2.
+
+Key Concepts
+
+- Serial Communication
+- Data Transmission
+- Data Reception
+- UART Configuration
+- STM32 HAL Library
+
+Project Status
+
+Source code and documentation prepared. Hardware testing pending.
