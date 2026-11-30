@@ -1,0 +1,21 @@
+Simulation Documentation
+
+Software
+
+STM32CubeIDE
+
+Testing Objectives
+
+1. Configure ADC1.
+2. Read internal temperature sensor data.
+3. Convert ADC values into temperature.
+4. Configure UART communication.
+5. Display temperature through the serial monitor.
+
+Expected Result
+
+Temperature readings should be transmitted periodically through UART.
+
+Simulation Status
+
+Compilation and testing pending.
