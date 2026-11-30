@@ -1,0 +1,38 @@
+Technical Documentation
+
+Project Title
+
+Digital Temperature Monitoring System Using STM32.
+
+Objective
+
+To measure the internal temperature of an STM32 microcontroller and transmit the calculated temperature through UART communication.
+
+Microcontroller
+
+STM32 NUCLEO-F401RE.
+
+Programming Language
+
+Embedded C.
+
+Peripherals
+
+- ADC
+- GPIO
+- USART2
+
+Communication
+
+UART serial communication at 115200 baud.
+
+Key Concepts
+
+- Analog to Digital Conversion
+- Internal Temperature Sensor
+- UART Data Transmission
+- STM32 HAL Library
+
+Project Status
+
+Source code and documentation prepared. Hardware testing pending.
