@@ -11,7 +11,3 @@ Components
 - 5V Relay
 - Resistors
 - Flyback Diode
-
-Status
-
-Circuit diagram pending.
