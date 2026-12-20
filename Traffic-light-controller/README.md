@@ -17,9 +17,6 @@ Arduino UNO, 6 LEDs (2 red, 2 yellow, 2 green), 6 x 220 ohm resistors
 - The ISR only sets a flag. The main loop counts seconds and changes state, so it never blocks on `delay()`.
 - **States:** A green (8 s) -> A yellow (3 s) -> B green (8 s) -> B yellow (3 s) -> repeat. The other lane is red in every state, so both lanes are never green together.
 
-## Run it
-Open the Wokwi project, replace `sketch.ino` with `TrafficLightController.ino` and `diagram.json` with the one in this folder, then press Start.
-
 ## Status
-State sequence and timing checked with a PC simulation of the state machine. Wokwi run:
+State sequence and timing checked with a PC simulation of the state machine. Wokwi run:https://wokwi.com/projects/481694408080248833
 
