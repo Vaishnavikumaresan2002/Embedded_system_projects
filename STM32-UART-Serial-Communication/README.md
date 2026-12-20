@@ -1,67 +1,22 @@
-UART-Based Serial Communication System Using STM32
+# UART-Based Serial Communication System using STM32
 
-Project Overview
+Packet-based serial communication between an STM32 NUCLEO-F401RE and a PC, using USART2 and the STM32 HAL library.
 
-This project demonstrates UART serial communication using the STM32 NUCLEO-F401RE development board.
+## Hardware / Software
+- STM32 NUCLEO-F401RE (ST-LINK virtual COM port over USB), STM32CubeIDE, Embedded C, HAL, Python 3 with pyserial for the test script
 
-The microcontroller transmits messages to a computer and receives data through UART communication.
+## Configuration
+USART2, PA2 (TX), PA3 (RX), 115200 baud, 8 data bits, no parity, 1 stop bit
 
-Hardware Requirements
+## Packet format
+`[0xAA] [CMD] [LEN] [DATA x LEN] [CHK]` where CHK is the XOR of CMD, LEN and all data bytes.
 
-- STM32 NUCLEO-F401RE
-- USB Connection
-- Computer
+| CMD | Meaning | Reply |
+|---|---|---|
+| 0x01 | PING | ACK (0x06) |
+| 0x02 | ECHO | same data back |
+| other / bad checksum | invalid | NACK (0x15) |
 
-Software Requirements
 
-- STM32CubeIDE
-- Embedded C
-- STM32 HAL Library
-- Serial Terminal
-
-Communication Configuration
-
-- Peripheral: USART2
-- TX Pin: PA2
-- RX Pin: PA3
-- Baud Rate: 115200
-- Data Bits: 8
-- Parity: None
-- Stop Bits: 1
-
-Working Principle
-
-1. STM32 initializes USART2.
-2. Microcontroller transmits a startup message.
-3. Computer receives the message.
-4. User sends a character through the serial terminal.
-5. STM32 receives the character.
-6. STM32 sends the received character back.
-
-Key Concepts
-
-- UART Communication
-- Serial Data Transmission
-- Serial Data Reception
-- GPIO Configuration
-- STM32 HAL Programming
-
-Applications
-
-- Embedded System Communication
-- Device Monitoring
-- Microcontroller Debugging
-- Serial Data Exchange
-
-Project Status
-
-Source code prepared.
-Compilation and hardware testing pending.
-
-Author
-
-Vaishnavi
-
-Programming Language
-
-Embedded C
+## Status
+Packet parser logic tested on a PC with a simulated UART.
